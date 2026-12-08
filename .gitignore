@@ -1,0 +1,20 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Optional local session files if someone runs the skill in this repo
+NEXT-STEP.md
+SESSION-HISTORY.md
